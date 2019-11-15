@@ -1,7 +1,7 @@
 # Features
 
 - Highly and easily configurable:
-  - Mechanical flexibility modelling
+  - Mechanical flexibility and motor inertia modelling
   - Sensor noise, jitter and delay modelling
   - Support external forces on frames (both impulse or via time-continuous callback)
   - Support user-defined internal dynamics
