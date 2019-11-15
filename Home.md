@@ -24,7 +24,7 @@
     - The log can be exported in CSV or binary on demand afterwards
   - No real-time display by default
     - A Python class offering this functionality is available
-  - * Cartpole: 20ms for 1000 integration steps, corresponding to about 3s of simulation *
+  - *Cartpole: 20ms for 1000 integration steps, corresponding to about 3s of simulation*
 
 - Highly parallelizable: 
   - Thread safe (single process - single core)
@@ -48,8 +48,8 @@
 - Mock of a High-Level Controller: none
 - Modelling must be improved:
   - Only "perfect" sensor data with noise/delay/jitter is available
-    - * No complementary filter for IMUs, no voltage to force converter for Force sensors... *
+    - *No complementary filter for IMUs, no voltage to force converter for Force sensors...*
   - Only "perfect" Low-level controller:
-    - * No voltage-current to torque-velocity conversion. No response time. *
+    - *No voltage-current to torque-velocity conversion. No response time.*
 - Error handling could be improved
-  - * Old-fashioned message + return code *
+  - *Old-fashioned message + return code*
