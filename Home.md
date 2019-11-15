@@ -46,7 +46,7 @@
 - Open-source Jiminy core: stable
 - Open-source Gym/Jiminy interface: stable
 - Mock of a High-Level Controller: none
-- Modelling must be improved:
+- Modelling still to be improved:
   - Only "perfect" sensor data with noise/delay/jitter is available
     - *No complementary filter for IMUs, no voltage to force converter for Force sensors...*
   - Only "perfect" Low-level controller:
