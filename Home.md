@@ -37,7 +37,7 @@
 # Drawbacks
 
 - Support only multiple point contact with the ground applied on frame
-  - The ground is flat
+  - User-defined ground profile using an implicit function: "f(x,y) = [z, vect_normal]"
   - No modelling of internal collisions contrary to Gazebo, ie for rotary joints
   - No collision between links
 
