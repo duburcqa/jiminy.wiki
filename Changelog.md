@@ -54,6 +54,7 @@
 - [x] Add helpers for the conversion from body frame to world frame for the linear velocity and acceleration of the freeflyer.
 - [x] Add full support of motor inertia in Engine computations
 - [x] Return a dictionary for the sensor data instead of a set of matrices
+- [x] Add support of user-defined ground profile.
 - [x] Check torques in simulation
 
 **V1.1** (to do)
