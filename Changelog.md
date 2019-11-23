@@ -54,12 +54,12 @@
 - [x] Add helpers for the conversion from body frame to world frame for the linear velocity and acceleration of the freeflyer.
 - [x] Add full support of motor inertia in Engine computations
 - [x] Return a dictionary for the sensor data instead of a set of matrices
+- [x] Check torques in simulation
 
 **V1.1** (to do)
 
 - [ ] Add automatic optimized mesh generation for the ground profile using CGAL
 - [ ] Remove hard-coded constant in C++ and Python code whenever it is possible
-- [ ] Check torques in simulation
-- [ ] Check stability with realistic friction coefficient
 - [ ] Add sensor drift
 - [ ] Add a motor object, with an internal dynamics converting current into torque
+- [ ] Improve friction model with the ground to be more realistic
