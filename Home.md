@@ -7,6 +7,7 @@
   - Support user-defined internal dynamics
   - Support both finite time and time-continuous update period for each sensor and the controller independently
   - Model uncertainties regarding the kinematics and dynamics properties
+  - User-defined ground profile using an implicit function: "f(x,y) = [z, vect_normal]"
 
 - Deterministic or non deterministic on demand but still **PERFECTLY REPEATABLE**
 
@@ -37,7 +38,8 @@
 # Drawbacks
 
 - Support only multiple point contact with the ground applied on frame
-  - User-defined ground profile using an implicit function: "f(x,y) = [z, vect_normal]"
+  - Collision with vertical surface is impossible
+    - *The simulation will fail if it happens*
   - No modelling of internal collisions contrary to Gazebo, ie for rotary joints
   - No collision between links
 
