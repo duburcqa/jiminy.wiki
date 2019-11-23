@@ -54,11 +54,11 @@
 - [x] Add helpers for the conversion from body frame to world frame for the linear velocity and acceleration of the freeflyer.
 - [x] Add full support of motor inertia in Engine computations
 - [x] Return a dictionary for the sensor data instead of a set of matrices
-- [_] Remove hard-coded constant in C++ and Python code whenever it is possible
+- [ ] Remove hard-coded constant in C++ and Python code whenever it is possible
 
 **V1.1** (to do)
 
-- [_] Check torques in simulation
-- [_] Check stability with realistic friction coefficient
-- [_] Add sensor drift
-- [_] Add a motor object, with an internal dynamics converting current into torque
+- [ ] Check torques in simulation
+- [ ] Check stability with realistic friction coefficient
+- [ ] Add sensor drift
+- [ ] Add a motor object, with an internal dynamics converting current into torque
