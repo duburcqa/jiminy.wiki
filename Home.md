@@ -21,7 +21,7 @@
   - C++ / Python shared pointer to avoid boost converts back-and-forth
 
 - Very fast:
-  - No real-time reading/writting on hard drive (only in CPU cache then RAM)
+  - No real-time reading/writing on hard drive (only in CPU cache then RAM)
     - The log can be exported in CSV or binary on demand afterwards
   - No real-time display by default
     - A Python class offering this functionality is available
@@ -51,7 +51,7 @@
 - Modelling still to be improved:
   - Only "perfect" sensor data with noise/delay/jitter is available
     - *No complementary filter for IMUs, no voltage to force converter for Force sensors...*
-  - Only "perfect" Low-level controller:
+  - Only "perfect" torque motor control:
     - *No voltage-current to torque-velocity conversion. No response time.*
 - Error handling could be improved
   - *Old-fashioned message + return code*
