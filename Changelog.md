@@ -48,7 +48,7 @@
 - [x] Provide an openAI interface for multi CPU and GPU reinforcement learning (including rendering)
 - [x] Successfully train the cartpole model using openAI baseline algorithms
 
-**V1.0** (doing)
+**V1.0** (done)
 
 - [x] Add getters in Python for the C++ const variables
 - [x] Add helpers for the conversion from body frame to world frame for the linear velocity and acceleration of the freeflyer.
@@ -57,7 +57,7 @@
 - [x] Add support of user-defined ground profile.
 - [x] Check torques in simulation
 
-**V1.1** (to do)
+**V1.1** (doing)
 
 - [ ] Add automatic optimized mesh generation for the ground profile using CGAL
 - [ ] Remove hard-coded constant in C++ and Python code whenever it is possible
