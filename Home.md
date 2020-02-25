@@ -32,6 +32,10 @@
   - Synchronous by default (a Python class offering asynchronous controller update is available)
   - No shared memory
 
+- Light weight:
+  - It takes about 2 minutes to compile from sources
+  - Pre-compiled binaries are less than 5mo
+
 - Well-suited for Reinforcement Learning: 
   - Fully compatible with Gym OpenAI and any libraries built on top of it
 
