@@ -39,7 +39,7 @@
 - Well-suited for Reinforcement Learning: 
   - Fully compatible with Gym OpenAI and any libraries built on top of it
 
-# Drawbacks
+# Limitations
 
 - Support only multiple point contact with the ground applied on frame
   - Collision with vertical surface is impossible
