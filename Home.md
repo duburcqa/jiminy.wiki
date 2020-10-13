@@ -5,6 +5,7 @@
   - Sensor noise, jitter and delay modelling
   - Support external forces on frames (both impulse or via time-continuous callback)
   - Support multi-robot simulation with interaction forces
+  - Support contact point and collision geometries (primitives and meshes)
   - Support user-defined internal dynamics
   - Support both finite time and time-continuous update period for each sensor and the controller independently
   - Model uncertainties regarding the kinematics and dynamics properties
