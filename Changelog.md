@@ -25,7 +25,7 @@
 
 - [x] Support both of Python2.7 and Python3.6
 - [x] Improve option type handling from-to Python-C++
-- [x] Provide an openAI interface for multi CPU and GPU reinforcement learning (including rendering)
+- [x] Provide an OpenAI Gym interface for multi CPU and GPU reinforcement learning (including rendering)
 - [x] Successfully train the cartpole model using openAI baseline algorithms
 
 **V0.7** (done)
