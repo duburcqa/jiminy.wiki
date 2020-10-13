@@ -1,10 +1,11 @@
-**V1.2** (ongoing)
+**V1.4** (ongoing)
 
 - [ ] Add automatic optimized mesh generation for the ground profile using CGAL
 - [ ] Remove hard-coded constant in C++ and Python code whenever it is possible
 - [ ] Add sensor drift
 - [ ] Add a motor with an realistic internal dynamics converting voltage/current into torque
 - [ ] Add motor delay
+- [ ] Implement [differential transmission](http://docs.ros.org/indigo/api/transmission_interface/html/c++/classtransmission__interface_1_1DifferentialTransmission.html)
 
 **V1.1** (done)
 
