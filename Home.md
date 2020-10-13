@@ -19,40 +19,40 @@
     - Useful to debugging and dynamic plots updated over time (not implemented so far)
 
 - Fast Python Interface:
-  - C++ / Python shared pointer to avoid boost converts back-and-forth
+  - C++ / Python shared pointer to avoid copy back-and-forth
 
 - Very fast:
   - No real-time reading/writing on hard drive (only in CPU cache then RAM)
     - The log can be exported in CSV or binary on demand afterwards
   - No real-time display by default
-    - A Python class offering this functionality is available
+    - Although Gym Jiminy offers this functionality
   - *Cartpole: 20ms for 1000 integration steps, corresponding to about 3s of simulation*
 
 - Highly parallelizable: 
   - Thread safe (single process - single core)
-  - Synchronous by default (a Python class offering asynchronous controller update is available)
+  - Synchronous by default
+    - Gym Jiminy offers asynchronous controller update
   - No shared memory
 
 - Light weight:
-  - It takes about 2 minutes to compile from sources
-  - Pre-compiled binaries are less than 5mo
+  - It takes about 3 minutes to compile from sources
+  - Pre-compiled binaries are less than 10mo
 
 - Well-suited for Reinforcement Learning: 
-  - Fully compatible with Gym OpenAI and any libraries built on top of it
+  - Fully compliant with OpenAI Gym API and therefore any machine learning framework built on top of it
 
 # Limitations
 
-- Support only multiple point contact with the ground applied on frame
-  - Collision with vertical surface is impossible
-    - *The simulation will fail if it happens*
-  - No modelling of internal collisions contrary to Gazebo, ie for rotary joints
-  - No collision between links
+- Collision with vertical surface is impossible
+  - *The simulation will fail if it happens*
+- No modelling of internal collisions contrary to Gazebo, ie for rotary joints
+- No collision between links
 
 # Development status
 
 - Open-source Jiminy core: stable
 - Open-source Gym/Jiminy interface: stable
-- Mock of a High-Level Controller: none
+- Mock of a High-Level Controllers: none
 - Modelling still to be improved:
   - Only "perfect" sensor data with noise/delay/jitter is available
     - *No complementary filter for IMUs, no voltage to force converter for Force sensors...*
