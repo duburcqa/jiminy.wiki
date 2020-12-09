@@ -20,7 +20,7 @@
     - Useful to debugging and dynamic plots updated over time (not implemented so far)
 
 - Fast Python Interface:
-  - C++ / Python shared pointer to avoid copy back-and-forth
+  - C++ / Python shared pointers to avoid copy back-and-forth
 
 - Very fast:
   - No real-time reading/writing on hard drive (only in CPU cache then RAM)
