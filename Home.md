@@ -24,10 +24,10 @@
 
 - Very fast:
   - No real-time reading/writing on hard drive (only in CPU cache then RAM)
-    - The log can be exported in CSV or binary on demand afterwards
+    - The log can be exported in CSV, HDF5 or binary on demand later on
   - No real-time display by default
     - Although Gym Jiminy offers this functionality
-  - *Cartpole: 20ms for 1000 integration steps, corresponding to about 3s of simulation*
+  - *Cartpole: 30ms for 1000 integration steps, corresponding to at most 3s of simulation*
 
 - Highly parallelizable: 
   - Thread safe (single process - single core)
