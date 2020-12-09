@@ -13,10 +13,10 @@
 
 - Deterministic or non deterministic on demand but still **PERFECTLY REPEATABLE**
 
-- Designed for fast and efficient optimal control research :
+- Designed for fast and efficient optimal control research:
   - Support step-by-step (optimized for performance) or one-shot simulation
   - Fully wrapped in Python. Designed for (almost) never have to recompile C++.
-  - Add variables to the logger on-the-fly without compiling
+  - Add variables to the logger on-the-fly
     - Useful to debugging and dynamic plots updated over time (not implemented so far)
 
 - Fast Python Interface:
