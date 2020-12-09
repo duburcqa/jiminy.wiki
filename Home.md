@@ -36,8 +36,8 @@
   - No shared memory
 
 - Light weight:
-  - It takes about 3 minutes to compile from sources
-  - Pre-compiled binaries are less than 10mo
+  - It takes about 5 minutes to compile from sources
+  - Pre-compiled binaries are about 10mo
 
 - Well-suited for Reinforcement Learning: 
   - Fully compliant with OpenAI Gym API and therefore any machine learning framework built on top of it
