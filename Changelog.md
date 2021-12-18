@@ -1,4 +1,4 @@
-**V1.5** (ongoing)
+**V1.7** (ongoing)
 
 - [ ] Add automatic optimized mesh generation for the ground profile using CGAL
 - [ ] Remove hard-coded constant in C++ and Python code whenever it is possible
