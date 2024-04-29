@@ -1,7 +1,7 @@
 # Features
 
 - Highly and easily configurable:
-  - Mechanical flexibility and motor inertia
+  - Mechanical backlash, structural deformation and motor inertia
   - Sensor noise, jitter and delay
   - External forces on frames (both impulse or via time-continuous callback)
   - Multi-robot simulation with interaction forces
@@ -56,5 +56,3 @@
   - Only "perfect" torque motor control:
     - *No voltage-current to torque-velocity conversion. No response time.*
   - No advanced transmission between motors and joints
-- Error handling could be improved
-  - *Old-fashioned message + return code*
