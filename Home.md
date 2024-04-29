@@ -23,9 +23,9 @@
 
 - Fast:
   - No real-time reading/writing on hard drive (only CPU cache and RAM)
-    - The log can be exported in CSV, HDF5 or binary on demand
-  - No real-time display by default
-  - *Atlas: ~40 real-time factor*
+    - The log can be exported in HDF5 or binary on demand
+  - No real-time 3D rendering by default
+  - *Atlas: ~80 real-time factor*
 
 - Highly parallelizable: 
   - Thread safe (single process - single core)
