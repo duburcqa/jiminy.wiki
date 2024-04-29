@@ -22,7 +22,7 @@
   - C++ / Python shared pointers to avoid copy back-and-forth
 
 - Fast:
-  - No real-time reading/writing on hard drive (only CPU cache and RAM)
+  - No real-time reading/writing on hard drive (RAM only)
     - The log can be exported in HDF5 or binary on demand
   - No real-time 3D rendering by default
   - *Atlas: ~80 real-time factor*
